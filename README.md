@@ -4,10 +4,10 @@ Just a repository.
 
 | Category |
 | :------: |
-| Introduction |
-| Hashing |
-| Repository |
-| Commit |
+| [Introduction]() |
+| [Hashing]() |
+| [Repository]() |
+| [Commit]() |
 
 ## Introduction
 
